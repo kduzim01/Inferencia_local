@@ -390,7 +390,8 @@ As conclusões são específicas ao ambiente e às execuções observadas. Não 
 
 Título do relatório: **Dos Modelos Recorrentes aos Grandes Modelos de Linguagem: Fundamentação Teórica e Experimentação de Inferência Local com Ollama**.
 
-A versão acadêmica aprovada contém 17 páginas, nove referências bibliográficas, nove tabelas, sete equações, um gráfico e dois trechos de código comparativos. O documento foi elaborado no Overleaf conforme o template SBC e contém declaração de uso de inteligência artificial. A organização do PDF e de seus fontes no repositório será realizada na próxima etapa.
+O relatório acadêmico será entregue separadamente em formato PDF, enquanto este repositório contempla a implementação prática, a documentação técnica e as evidências experimentais do trabalho.
+
 
 Referências utilizadas no relatório:
 
