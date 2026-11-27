@@ -61,8 +61,6 @@ A quantização reduz os requisitos de memória e armazenamento do modelo, favor
 
 ## 4. Organização do projeto
 
-Estrutura recomendada para a organização final do repositório. A pasta `docs/` e o nome padronizado do PDF são propostas de organização; o versionamento ainda não foi realizado nesta etapa.
-
 ```text
 Trabalho3Etapa/
 ├── main.py
@@ -70,7 +68,7 @@ Trabalho3Etapa/
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-├── resultados/
+└── resultados/
     ├── resposta_<identificador>.txt
     └── metricas_<identificador>.json
 ```
@@ -79,7 +77,6 @@ Trabalho3Etapa/
 - `Exemplo Script Python.py`: script de referência fornecido pelo professor, preservado separadamente caso seja incluído no repositório.
 - `requirements.txt`: dependências versionadas do ambiente.
 - `resultados/`: respostas originais e métricas das execuções concluídas.
-- `docs/`: relatório acadêmico aprovado e, se disponibilizados, arquivos-fonte do Overleaf.
 - `.venv/`: ambiente virtual local, que não deve ser versionado.
 
 ## 5. Instalação e preparação do ambiente
