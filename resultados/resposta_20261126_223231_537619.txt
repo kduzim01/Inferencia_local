@@ -1,0 +1,74 @@
+Aqui está um algoritmo de ordenação Bubble Sort em C bem documentado:
+
+```c
+#include <stdio.h>
+
+// Função para imprimir o array
+void printArray(int array[], int size) {
+    int i;
+    for (i = 0; i < size; i++) {
+        printf("%d ", array[i]);
+    }
+    printf("\n");
+}
+
+// Função para implementar Bubble Sort
+void bubbleSort(int array[], int size) {
+    int i, j, temp;
+
+    // O loop externo percorre todo o array
+    for (i = 0; i < size - 1; i++) {
+        // O loop interno compara cada par de adjacentes
+        for (j = 0; j < size - i - 1; j++) {
+            // Se o elemento atual for maior que o próximo, troca-os
+            if (array[j] > array[j + 1]) {
+                // Troca array[j] e array[j+1]
+                temp = array[j];
+                array[j] = array[j + 1];
+                array[j + 1] = temp;
+            }
+        }
+    }
+}
+
+// Função principal
+int main() {
+    int array[] = {64, 34, 25, 12, 22, 11, 90};
+    int size = sizeof(array) / sizeof(array[0]);
+
+    printf("Array original: \n");
+    printArray(array, size);
+
+    bubbleSort(array, size);
+
+    printf("\nArray ordenado: \n");
+    printArray(array, size);
+
+    return 0;
+}
+```
+
+### Explicação:
+
+1. **printArray**: Esta função imprime os elementos do array.
+2. **bubbleSort**: Esta é a função principal que implementa o Bubble Sort.
+   - **i**: Loop externo que percorre todo o array. Ele garante que o array seja completamente ordenado.
+   - **j**: Loop interno que compara cada par de adjacentes.
+   - **temp**: Variável temporária usada para trocar elementos durante a comparação.
+3. **main**: Função principal que demonstra como usar o Bubble Sort.
+   - Cria um array de exemplo e obtém seu tamanho.
+   - Imprime o array original.
+   - Chama a função `bubbleSort` para ordenar o array.
+   - Imprime o array ordenado.
+
+### Como Funciona:
+
+O Bubble Sort funciona comparando cada par de elementos adjacentes e trocando-os se estiverem em ordem errada. O processo é repetido até que todo o array esteja ordenado. Cada passo do algoritmo "bolha" o maior elemento para o final do array, por isso o nome "Bubble Sort".
+
+### Complexidade:
+
+- **Melhor Caso**: O(n) (quando o array já está ordenado).
+- **Caso Médio**: O(n^2).
+- **Pior Caso**: O(n^2).
+
+Bubble Sort é simples e fácil de entender, mas não é eficiente para grandes conjuntos de dados devido à sua complexidade de tempo quadrática.

@@ -1,0 +1,52 @@
+```c
+#include <stdio.h>
+
+/**
+ * Função que implementa o algoritmo de ordenação Bubble Sort.
+ *
+ * @param arr O array de elementos a ser ordenado.
+ * @param n O tamanho do array.
+ */
+void bubbleSort(int arr[], int n) {
+    int i, j, temp;
+    for (i = 0; i < n-1; i++) {     
+        // Últimos i elementos já estão em ordem
+        for (j = 0; j < n-i-1; j++) {
+            // Percorre o array do início até n-i-1
+            // Troca se o elemento encontrado é maior que o próximo
+            if (arr[j] > arr[j+1]) {
+                temp = arr[j];
+                arr[j] = arr[j+1];
+                arr[j+1] = temp;
+            }
+        }
+    }
+}
+
+/**
+ * Função que imprime o array.
+ *
+ * @param arr O array a ser impresso.
+ * @param size O tamanho do array.
+ */
+void printArray(int arr[], int size) {
+    int i;
+    for (i=0; i < size; i++)
+        printf("%d ", arr[i]);
+    printf("\n");
+}
+
+// Função principal para testar o Bubble Sort
+int main() {
+    int arr[] = {64, 34, 25, 12, 22, 11, 90};
+    int n = sizeof(arr)/sizeof(arr[0]);
+    printf("Array original:\n");
+    printArray(arr, n);
+    bubbleSort(arr, n);
+    printf("\nArray ordenado:\n");
+    printArray(arr, n);
+    return 0;
+}
+```
+
+Este código implementa o algoritmo de ordenação Bubble Sort em C. O algoritmo compara pares adjacentes de elementos no array e os troca se estiverem na ordem errada. Este processo é repetido por n-1 vezes, onde n é o tamanho do array. Cada iteração garante que o maior elemento não ordenado "suba" até o seu lugar final no array, como uma bolha. O processo é repetido até que todo o array esteja ordenado.

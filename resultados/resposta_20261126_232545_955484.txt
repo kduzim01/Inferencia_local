@@ -1,0 +1,98 @@
+Claro! Abaixo está um algoritmo de ordenação Bubble Sort em C bem documentado:
+
+```c
+#include <stdio.h>
+#include <stdbool.h>
+
+/**
+ * Função para realizar a ordenação Bubble Sort
+ *
+ * @param arr O array a ser ordenado
+ * @param n O tamanho do array
+ */
+void bubbleSort(int arr[], int n) {
+    int i, j, temp;
+    bool swapped;
+
+    // Loop externo que percorre todo o array
+    for (i = 0; i < n-1; i++) {
+        // Flag para verificar se houve trocas na iteração atual
+        swapped = false;
+
+        // Loop interno que percorre o array da parte não ordenada
+        for (j = 0; j < n-i-1; j++) {
+            // Compara dois elementos adjacentes
+            if (arr[j] > arr[j+1]) {
+                // Troca os elementos
+                temp = arr[j];
+                arr[j] = arr[j+1];
+                arr[j+1] = temp;
+                // Define a flag como true para indicar que houve uma troca
+                swapped = true;
+            }
+        }
+
+        // Se nenhuma troca ocorreu na iteração atual, o array já está ordenado
+        if (!swapped)
+            break;
+    }
+}
+
+/**
+ * Função para imprimir o array
+ *
+ * @param arr O array a ser impresso
+ * @param n O tamanho do array
+ */
+void printArray(int arr[], int n) {
+    int i;
+    for (i = 0; i < n; i++)
+        printf("%d ", arr[i]);
+    printf("\n");
+}
+
+/**
+ * Função principal para testar o Bubble Sort
+ */
+int main() {
+    int arr[] = {64, 34, 25, 12, 22, 11, 90};
+    int n = sizeof(arr)/sizeof(arr[0]);
+
+    printf("Array original:\n");
+    printArray(arr, n);
+
+    bubbleSort(arr, n);
+
+    printf("\nArray ordenado:\n");
+    printArray(arr, n);
+
+    return 0;
+}
+```
+
+### Explicação do código:
+
+1. **Função `bubbleSort`**:
+   - **Parâmetros**:
+     - `arr`: O array a ser ordenado.
+     - `n`: O tamanho do array.
+   - **Lógica**:
+     - O algoritmo percorre o array várias vezes, cada vez movendo o maior elemento não ordenado para o final.
+     - A variável `swapped` é usada como uma flag para verificar se houve trocas na iteração atual. Se não houver trocas, o array já está ordenado e o loop pode ser interrompido.
+
+2. **Função `printArray`**:
+   - **Parâmetros**:
+     - `arr`: O array a ser impresso.
+     - `n`: O tamanho do array.
+   - **Lógica**:
+     - Imprime cada elemento do array.
+
+3. **Função `main`**:
+   - Cria um array de exemplo e chama a função `bubbleSort` para ordená-lo.
+   - Imprime o array original e o array ordenado.
+
+### Complexidade:
+- **Melhor Caso**: \(O(n)\) (quando o array já está ordenado)
+- **Caso Médio e Pior Caso**: \(O(n^2)\)
+
+O Bubble Sort é um algoritmo simples mas ineficiente para grandes conjuntos de dados, pois seu pior caso é \(O(n^2)\). No entanto, é bom para entender o conceito de algoritmos de ordenação de forma básica.

@@ -1,0 +1,73 @@
+Aqui está um algoritmo de ordenação Bubble Sort em C, bem documentado:
+
+```c
+#include <stdio.h>
+
+// Função para realizar a ordenação Bubble Sort
+void bubbleSort(int arr[], int n) {
+    int i, j, temp;
+
+    // Loop principal que percorre o array n vezes
+    for (i = 0; i < n - 1; i++) {
+        // Últimos i elementos já estão ordenados
+        for (j = 0; j < n - i - 1; j++) {
+            // Se o elemento encontrado for maior que o próximo,
+            // troque-os
+            if (arr[j] > arr[j + 1]) {
+                // Troca os elementos usando uma variável temporária
+                temp = arr[j];
+                arr[j] = arr[j + 1];
+                arr[j + 1] = temp;
+            }
+        }
+    }
+}
+
+// Função para imprimir um array
+void printArray(int arr[], int size) {
+    int i;
+    for (i = 0; i < size; i++) {
+        printf("%d ", arr[i]);
+    }
+    printf("\n");
+}
+
+// Função principal para testar o Bubble Sort
+int main() {
+    int arr[] = {64, 34, 25, 12, 22, 11, 90};
+    int n = sizeof(arr)/sizeof(arr[0]);
+    int i;
+
+    printf("Array original: \n");
+    printArray(arr, n);
+
+    bubbleSort(arr, n);
+
+    printf("Array ordenado (Bubble Sort): \n");
+    printArray(arr, n);
+
+    return 0;
+}
+```
+
+### Explicação do Código:
+
+1. **Função `bubbleSort`:**
+   - Recebe um array de inteiros e o tamanho do array.
+   - Usa dois loops aninhados para comparar e trocar elementos adjacentes.
+   - O primeiro loop garante que todos os elementos após as iterações posteriores estejam ordenados.
+   - O segundo loop compara elementos consecutivos e troca-os se estiverem fora de ordem.
+
+2. **Função `printArray`:**
+   - Recebe um array de inteiros e o tamanho do array.
+   - Imprime todos os elementos do array separados por espaço.
+
+3. **Função `main`:**
+   - Cria um array de exemplo.
+   - Calcula o tamanho do array.
+   - Imprime o array original.
+   - Chama a função `bubbleSort` para ordenar o array.
+   - Imprime o array ordenado após a chamada da função `bubbleSort`.
+
+### Documentação:
+- Cada função e parte do código é comentada para explicar o que faz, facilitando a compreensão e o uso do algoritmo.

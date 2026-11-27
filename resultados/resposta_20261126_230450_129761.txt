@@ -1,0 +1,76 @@
+Claro! Abaixo está um algoritmo de ordenação Bubble Sort em C, bem documentado:
+
+```c
+#include <stdio.h>
+
+// Função para trocar dois elementos
+void trocar(int* a, int* b) {
+    int temp = *a;
+    *a = *b;
+    *b = temp;
+}
+
+// Função para implementar o Bubble Sort
+void bubbleSort(int arr[], int n) {
+    int i, j;
+
+    // Laço externo para controlar o número de iterações
+    for (i = 0; i < n-1; i++) {
+        
+        // Laço interno para comparar elementos adjacentes e trocar se necessário
+        for (j = 0; j < n-i-1; j++) {
+            if (arr[j] > arr[j+1]) {
+                trocar(&arr[j], &arr[j+1]);
+            }
+        }
+    }
+}
+
+// Função para imprimir o array
+void imprimirArray(int arr[], int size) {
+    int i;
+    for (i = 0; i < size; i++) {
+        printf("%d ", arr[i]);
+    }
+    printf("\n");
+}
+
+int main() {
+    int arr[] = {64, 34, 25, 12, 22, 11, 90};
+    int n = sizeof(arr)/sizeof(arr[0]);
+    printf("Array original:\n");
+    imprimirArray(arr, n);
+
+    bubbleSort(arr, n);
+    printf("\nArray ordenado usando Bubble Sort:\n");
+    imprimirArray(arr, n);
+
+    return 0;
+}
+```
+
+### Explicação do Código:
+
+1. **Função `trocar(int* a, int* b)`**:
+   - Esta função troca dois elementos do array. Recebe ponteiros para os dois elementos que devem ser trocados.
+
+2. **Função `bubbleSort(int arr[], int n)`**:
+   - Esta é a função principal do Bubble Sort.
+   - Ela usa dois laços `for` aninhados:
+     - O primeiro laço itera sobre todas as iterações necessárias (de 0 a `n-1`).
+     - O segundo laço compara elementos adjacentes e troca-os se estiverem em ordem errada.
+   - A cada iteração do primeiro laço, o maior elemento 'bolha' para o final do array, por isso o segundo laço é limitado por `n-i-1` para evitar comparações desnecessárias já ordenadas.
+
+3. **Função `imprimirArray(int arr[], int size)`**:
+   - Esta função imprime os elementos do array, que é útil para verificar o estado do array antes e depois da ordenação.
+
+4. **Função `main()`**:
+   - A função principal que demonstra o uso das funções acima.
+   - Cria um array de exemplo, imprime o array original, ordena o array usando `bubbleSort` e imprime o array ordenado.
+
+### Como Usar:
+1. Compile o código em um compilador C.
+2. Execute o programa.
+3. Verifique a saída no terminal para ver o array original e o array ordenado.
+
+O Bubble Sort é um algoritmo simples, mas não eficiente para grandes conjuntos de dados, pois seu tempo de complexidade é de O(n^2).

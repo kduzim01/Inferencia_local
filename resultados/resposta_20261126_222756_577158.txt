@@ -1,0 +1,85 @@
+Aqui está um algoritmo de ordenação Bubble Sort em C, bem documentado:
+
+```c
+#include <stdio.h>
+
+// Função para realizar a troca de dois elementos
+void swap(int* a, int* b) {
+    int temp = *a;
+    *a = *b;
+    *b = temp;
+}
+
+// Função que implementa o Bubble Sort
+void bubbleSort(int arr[], int n) {
+    int i, j;
+
+    // Externa loop percorre todos os elementos do array
+    for (i = 0; i < n-1; i++) {
+        
+        // Interno loop percorre a subarray não ordenada
+        for (j = 0; j < n-i-1; j++) {
+            
+            // Se o elemento encontrado for maior que o próximo,
+            // troca-os
+            if (arr[j] > arr[j+1]) {
+                swap(&arr[j], &arr[j+1]);
+            }
+        }
+    }
+}
+
+// Função para imprimir o array
+void printArray(int arr[], int size) {
+    int i;
+    for (i = 0; i < size; i++)
+        printf("%d ", arr[i]);
+    printf("\n");
+}
+
+// Função principal para testar o Bubble Sort
+int main() {
+    int arr[] = {64, 34, 25, 12, 22, 11, 90};
+    int n = sizeof(arr)/sizeof(arr[0]);
+    printf("Array original: \n");
+    printArray(arr, n);
+
+    bubbleSort(arr, n);
+    printf("\nArray ordenado: \n");
+    printArray(arr, n);
+
+    return 0;
+}
+```
+
+### Explicação:
+
+1. **swap(int* a, int* b)**:
+    - Esta função troca os valores de duas variáveis passadas por referência. É usada para ajudar na ordenação do array.
+
+2. **bubbleSort(int arr[], int n)**:
+    - Esta função implementa o Bubble Sort.
+    - A primeira `for` itera pelo array.
+    - A segunda `for` compara cada par de elementos adjacente e os troca se estiverem em ordem errada.
+    - Esse processo é repetido até que o array esteja completamente ordenado.
+
+3. **printArray(int arr[], int size)**:
+    - Esta função imprime os elementos do array.
+
+4. **main()**:
+    - A função `main()` demonstra o uso do Bubble Sort com um exemplo. Ele inicializa um array, imprime o array original, chama a função `bubbleSort()` para ordenar o array e, finalmente, imprime o array ordenado.
+
+### Exemplo de Saída:
+```
+Array original: 
+64 34 25 12 22 11 90 
+Array ordenado: 
+11 12 22 25 34 64 90 
+```
+
+### Complexidade do Tempo:
+- **Melhor Caso**: O(Bubble Sort) = O(n) (quando o array já está ordenado)
+- **Pior Caso**: O(Bubble Sort) = O(n^2) (quando o array está ordenado em ordem inversa)
+- **Caso Médio**: O(Bubble Sort) = O(n^2) 
+
+Bubble Sort não é eficiente para grandes conjuntos de dados devido à sua complexidade de tempo quadrática, mas é simples de implementar e funciona bem para conjuntos de dados pequenos ou praticamente ordenados.

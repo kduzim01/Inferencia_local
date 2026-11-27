@@ -1,0 +1,15 @@
+{
+    "data_execucao": "2026-11-26T23:25:45.955484",
+    "modelo": "qwen2.5-coder:7b",
+    "prompt": "Escreva um algoritmo de ordenação Bubble Sort em C bem documentado.",
+    "temperature": 0.9,
+    "top_p": 0.9,
+    "num_predict": 1500,
+    "tokens_entrada": 47,
+    "tokens_gerados": 810,
+    "tempo_total_segundos": 33.5656054,
+    "tempo_geracao_segundos": 33.495629,
+    "tokens_por_segundo": 24.18225972111167,
+    "motivo_finalizacao": "stop",
+    "arquivo_resposta": "resultados\\resposta_20261126_232545_955484.txt"
+}
