@@ -264,7 +264,6 @@ Get-Content .\resultados\metricas_20261126_231652_566165.json -Encoding UTF8
 | 5. Experimentação | Três temperaturas principais e uma repetição complementar, mantendo os parâmetros informados constantes. |
 | 6. Análise | Comparação quantitativa e inspeção estática dos códigos C, com identificação de inconsistências e limitações. |
 | 7. Documentação | Relatório no Overleaf, revisão SBC, nove referências, exemplos de código e aprovação do PDF de 17 páginas; elaboração deste README. |
-| 8. Auditoria dos entregáveis | Pendente de organização e conferência do pacote final e do versionamento. |
 
 ### 7.1. Evolução do script
 
