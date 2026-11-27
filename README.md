@@ -71,14 +71,8 @@ Trabalho3Etapa/
 ├── README.md
 ├── .gitignore
 ├── resultados/
-│   ├── resposta_<identificador>.txt
-│   └── metricas_<identificador>.json
-└── docs/
-    ├── relatorio.pdf
-    ├── main.tex
-    ├── sbc-template.bib
-    ├── sbc-template.sty
-    └── sbc.bst
+    ├── resposta_<identificador>.txt
+    └── metricas_<identificador>.json
 ```
 
 - `main.py`: aplicação Python final, desenvolvida e validada localmente.
